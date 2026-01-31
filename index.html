@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contacts Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- TOP TITLE -->
+    <h1 class="page-title">Contacts Manager</h1>
+
+    <div class="grid">
+      <!-- AUTH CARD -->
+      <section class="auth-card">
+        <h2 id="authTitle">Welcome Back</h2>
+        <p class="auth-subtitle" id="authSubtitle">
+          Sign in to access your contacts
+        </p>
+
+        <form id="authForm">
+          <label class="field">
+            <span>Email Address</span>
+            <input type="email" name="email" placeholder="your@email.com" required />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input type="password" name="password" placeholder="••••••••" required />
+          </label>
+
+          <button type="submit" id="authButton">Sign In</button>
+          <p class="msg" id="authMsg"></p>
+        </form>
+
+        <button type="button" id="logoutBtn" class="secondary">Logout</button>
+
+        <p class="auth-switch">
+          <span id="authSwitchText">Don't have an account?</span>
+          <a href="#" id="authSwitchLink">Create one</a>
+        </p>
+      </section>
+
+      <!-- CREATE CONTACT -->
+      <section class="card">
+        <h2>Create Contact</h2>
+        <form id="contactForm">
+          <label class="field">
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+
+          <label class="field">
+            <span>Phone</span>
+            <input type="text" name="phone" required />
+          </label>
+
+          <label class="field">
+            <span>Email (optional)</span>
+            <input type="email" name="email" />
+          </label>
+
+          <button type="submit">Add Contact</button>
+          <p class="msg" id="contactMsg"></p>
+        </form>
+      </section>
+
+      <!-- CONTACTS LIST -->
+      <section class="card">
+        <div class="row">
+          <h2>Your Contacts</h2>
+          <button id="refreshBtn" class="secondary" type="button">Refresh</button>
+        </div>
+        <ul id="contactsList" class="contacts-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
